@@ -1,2 +1,1 @@
-Welcome to the ursula_oldenburg wiki!
-Die erste Seite.
+Sehen Sie sich die Website unter folgender URL an: www.krankengymnastik-boesel.de
